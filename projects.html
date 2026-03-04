@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — SoftXone</title>
+  <meta name="description" content="Explore SoftXone's portfolio of successful projects across web development, mobile apps, graphic design, digital marketing, and AI solutions." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader">
+  <div class="loader-inner">
+    <div class="loader-logo"><span style="color:#7B2D00">SOFT</span><span style="color:#F5A623">X</span><span style="color:#7B2D00">ONE</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-x">X</div>
+      <span><span class="logo-soft">SOFT</span><span class="logo-one">XONE</span></span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <div class="toggle-thumb">🌙</div>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-content container">
+    <div class="section-tag" data-aos="fade-down"><i class="fas fa-briefcase"></i> Our Portfolio</div>
+    <h1 data-aos="fade-up">Our <span class="text-gradient">Projects</span></h1>
+    <p data-aos="fade-up" data-aos-delay="100">200+ successful projects delivered across industries. Here's a showcase of our finest work.</p>
+    <div class="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+      <a href="index.html">Home</a>
+      <i class="fas fa-chevron-right"></i>
+      <span>Projects</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section-padding">
+  <div class="container">
+
+    <!-- Filter Buttons -->
+    <div class="projects-filter" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="design">Graphic Design</button>
+      <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+      <button class="filter-btn" data-filter="ai">AI & Automation</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+
+      <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="E-Commerce Store" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn" title="View Project"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn" title="Similar Project"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Web Development</div>
+          <h3 class="project-title">E-Commerce Fashion Store</h3>
+          <p class="project-desc">Full-featured Shopify store with custom theme, payment integration, and inventory management system.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="mobile" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Food Delivery App" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Mobile App</div>
+          <h3 class="project-title">Food Delivery App</h3>
+          <p class="project-desc">Cross-platform Flutter app with real-time GPS tracking, payment gateway, and restaurant management dashboard.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="design" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Brand Identity" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Graphic Design</div>
+          <h3 class="project-title">Corporate Brand Identity</h3>
+          <p class="project-desc">Complete brand identity package including logo, business cards, letterhead, and comprehensive brand guidelines.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&q=80" alt="Corporate Website" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Web Development</div>
+          <h3 class="project-title">Corporate Business Website</h3>
+          <p class="project-desc">Professional multi-page corporate website with CMS integration, contact forms, and SEO optimization.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="marketing" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=600&q=80" alt="Digital Marketing" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Digital Marketing</div>
+          <h3 class="project-title">Social Media Growth Campaign</h3>
+          <p class="project-desc">Comprehensive social media strategy that grew a retail brand's following by 300% in 3 months with 5x ROI on ad spend.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="ai" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" alt="AI Chatbot" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">AI & Automation</div>
+          <h3 class="project-title">AI Customer Service Chatbot</h3>
+          <p class="project-desc">Intelligent AI chatbot that handles 80% of customer queries automatically, reducing support costs by 60%.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="mobile" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="Healthcare App" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Mobile App</div>
+          <h3 class="project-title">Healthcare Appointment App</h3>
+          <p class="project-desc">iOS & Android app for booking doctor appointments, managing prescriptions, and telemedicine consultations.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="design" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="Social Media Design" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Graphic Design</div>
+          <h3 class="project-title">Social Media Content Pack</h3>
+          <p class="project-desc">Monthly social media design package with 30+ custom posts, stories, and ad creatives for a fashion brand.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=600&q=80" alt="SaaS Platform" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Web Development</div>
+          <h3 class="project-title">SaaS Project Management Tool</h3>
+          <p class="project-desc">Custom web application with team collaboration, task management, time tracking, and billing features.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="marketing" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=600&q=80" alt="SEO Campaign" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Digital Marketing</div>
+          <h3 class="project-title">SEO & Content Strategy</h3>
+          <p class="project-desc">Comprehensive SEO campaign that increased organic traffic by 450% and ranked 20+ keywords on Google's first page.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="ai" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=80" alt="CRM Automation" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">AI & Automation</div>
+          <h3 class="project-title">CRM Automation System</h3>
+          <p class="project-desc">End-to-end CRM automation with lead scoring, automated follow-ups, and sales pipeline management.</p>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="design" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-img">
+          <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600&q=80" alt="Video Production" loading="lazy" />
+          <div class="project-overlay">
+            <div class="project-overlay-actions">
+              <a href="#" class="project-overlay-btn"><i class="fas fa-eye"></i></a>
+              <a href="contact.html" class="project-overlay-btn"><i class="fas fa-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-category">Video Editing</div>
+          <h3 class="project-title">Product Launch Video Series</h3>
+          <p class="project-desc">Series of 10 promotional videos with motion graphics, color grading, and professional sound design for a product launch.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="stat-icon"><i class="fas fa-globe"></i></div>
+        <div class="stat-number" data-count="80" data-suffix="+">0+</div>
+        <div class="stat-label">Web Projects</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+        <div class="stat-number" data-count="45" data-suffix="+">0+</div>
+        <div class="stat-label">Mobile Apps</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-icon"><i class="fas fa-paint-brush"></i></div>
+        <div class="stat-number" data-count="60" data-suffix="+">0+</div>
+        <div class="stat-label">Design Projects</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-icon"><i class="fas fa-robot"></i></div>
+        <div class="stat-number" data-count="20" data-suffix="+">0+</div>
+        <div class="stat-label">AI Solutions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content" data-aos="zoom-in">
+      <h2>Have a Project in <span style="text-decoration:underline;text-decoration-color:rgba(255,255,255,0.4)">Mind</span>?</h2>
+      <p>Let's add your project to our success story. Get a free consultation today.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-white btn-lg"><i class="fas fa-paper-plane"></i> Start Your Project</a>
+        <a href="services.html" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5);color:#fff"><i class="fas fa-cogs"></i> Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand footer-col">
+        <a href="index.html" class="nav-logo" style="margin-bottom:20px;display:inline-flex">
+          <div class="logo-x">X</div>
+          <span><span style="color:#F5A623">SOFT</span><span style="color:#fff">XONE</span></span>
+        </a>
+        <p>SoftXone is Pakistan's leading digital agency delivering world-class web, mobile, design, and marketing solutions that drive real business growth.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Mobile Apps</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Graphic Design</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Digital Marketing</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> AI & Automation</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Video Editing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text"><strong>Address</strong>Bhayani Heights, Maskan, Karachi, Pakistan</div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone"></i></div>
+          <div class="footer-contact-text"><strong>Phone</strong><a href="tel:+923322193728" style="color:rgba(255,255,255,0.6)">+92 332 2193728</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text"><strong>Email</strong><a href="mailto:info.softxone@gmail.com" style="color:rgba(255,255,255,0.6)">info.softxone@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <a href="index.html">SoftXone</a>. All rights reserved. Developed by <a href="mailto:info.softxone@gmail.com">Ayesha Abdul Rahman</a>.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
